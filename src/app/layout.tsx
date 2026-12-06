@@ -14,6 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Tactical Asset Log",
+  manifest: "/tal.webmanifest",
+  icons: { apple: { url: "/icons/tal-180.png", sizes: "180x180", type: "image/png" } },
   description: "Tactical Asset Log (TAL) — fleet inspection and readiness tracking.",
 };
 
